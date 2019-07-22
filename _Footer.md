@@ -1,1 +1,1 @@
-[Basic Insatll](http://marlinfw.org/docs/basics/install.html)
+[Official site ](http://marlinfw.org/)     [Install](http://marlinfw.org/docs/basics/install.html)
