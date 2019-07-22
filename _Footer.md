@@ -1,0 +1,1 @@
+[Basic Insatll](http://marlinfw.org/docs/basics/install.html)
